@@ -1,0 +1,12 @@
+sites:
+  # Example site configuration
+  - sitemapUrl: https://example.com/sitemap.xml
+    key: your-indexnow-key-here
+
+  # You can add multiple sites:
+  # - sitemapUrl: https://another-site.com/sitemap.xml
+  #   key: another-indexnow-key
+
+  # Comment out sites to skip them temporarily:
+  # - sitemapUrl: https://disabled-site.com/sitemap.xml
+  #   key: some-key
