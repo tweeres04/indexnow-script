@@ -4,7 +4,8 @@
   "description": "Submit sitemap URLs to IndexNow",
   "main": "src/index.ts",
   "scripts": {
-    "submit": "tsx src/index.ts"
+    "submit": "tsx src/index.ts",
+    "generate-key": "node -e \"console.log(crypto.randomUUID().replace(/-/g, ''))\""
   },
   "keywords": [
     "indexnow",
